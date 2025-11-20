@@ -6,7 +6,6 @@
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
         <version>3.5.7</version>
-        <relativePath/>
     </parent>
 
     <groupId>com.mz</groupId>
@@ -25,6 +24,8 @@
 
     <modules>
         <module>quick-start</module>
+        <module>chat-client</module>
+        <module>more-platform-and-model</module>
     </modules>
 
     <dependencies>

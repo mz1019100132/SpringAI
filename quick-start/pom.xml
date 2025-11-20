@@ -6,8 +6,8 @@
 		<groupId>com.mz</groupId>
 		<artifactId>spring-ai-parent</artifactId>
 		<version>0.0.1-SNAPSHOT</version>
-		<relativePath/>
 	</parent>
+
 	<artifactId>quick-start</artifactId>
 	<name>quick-start</name>
 	<description>quick-start</description>
